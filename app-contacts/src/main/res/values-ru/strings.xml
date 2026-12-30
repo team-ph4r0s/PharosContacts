@@ -1,0 +1,309 @@
+<resources>
+    <string name="app_name">PharosContacts</string>
+    <string name="launcher_name">PContacts</string>
+    <string name="edition_offline">Офлайн-версия</string>
+    <string name="edition_offline_short">Офлайн</string>
+    <string name="edition_standard">Стандартная версия</string>
+    <string name="edition_standard_short">Стандартная</string>
+
+    <!-- Экран разрешения -->
+    <string name="permission_title">Доступ к контактам</string>
+    <string name="permission_desc">Разрешите доступ, чтобы просматривать, искать и приводить в порядок адресную книгу прямо на устройстве.</string>
+    <string name="permission_denied_retry_desc">Для отображения адресной книги нужен доступ к контактам. Разрешите доступ, чтобы продолжить.</string>
+    <string name="permission_denied_permanent_desc">Доступ к контактам отключён. Откройте настройки системы и включите разрешение для контактов.</string>
+    <string name="permission_grant_action">Разрешить доступ</string>
+    <string name="permission_grant_retry">Повторить запрос</string>
+    <string name="permission_open_settings">Открыть настройки</string>
+    <string name="permission_privacy_header">Приватность по умолчанию</string>
+    <string name="permission_point_local_title">Остаётся на устройстве</string>
+    <string name="permission_point_local_desc">Хранится локально на вашем устройстве.</string>
+    <string name="permission_point_no_telemetry_title">Без трекеров и аналитики</string>
+    <string name="permission_point_no_telemetry_desc">Данные не собираются и никуда не уходят.</string>
+    <string name="permission_point_offline_title">Работает офлайн</string>
+    <string name="permission_point_offline_desc">Поиск и очистка работают без интернета.</string>
+
+    <!-- Поиск, фильтры и состояния списка -->
+    <string name="search_contacts_hint">Поиск контактов</string>
+    <string name="search_clear">Очистить поиск</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_favorites">Избранные</string>
+    <string name="filter_groups">Группы</string>
+    <string name="filter_needs_attention">Требуют внимания</string>
+    <string name="filter_accounts">Аккаунты</string>
+    <string name="contacts_empty_title">Контактов пока нет</string>
+    <string name="contacts_empty_desc">Добавьте первый контакт или импортируйте файл контактов (.vcf), чтобы наполнить адресную книгу.</string>
+    <string name="contacts_no_results_title">Ничего не найдено</string>
+    <string name="contacts_no_results_desc">Попробуйте изменить запрос или сбросить активные фильтры.</string>
+    <string name="contacts_reset_filters">Сбросить фильтры</string>
+    <string name="contacts_error_title">Не удалось загрузить контакты</string>
+    <string name="contacts_retry">Повторить</string>
+    <string name="contacts_unnamed">Без имени</string>
+
+    <!-- Вкладки -->
+    <string name="tab_contacts">Контакты</string>
+    <string name="tab_hygiene">Очистка</string>
+    <string name="tab_birthdays">Дни рождения</string>
+    <string name="tab_settings">Настройки</string>
+
+    <!-- Действия -->
+    <string name="action_call">Позвонить</string>
+    <string name="action_message">Сообщение</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_select_all">Выбрать все</string>
+    <string name="action_favorite">В избранное</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_undo">Отменить</string>
+    <string name="action_sort_last_name">Сортировать по фамилии</string>
+    <string name="action_sort_first_name">Сортировать по имени</string>
+    <string name="action_add_contact">Добавить контакт</string>
+    <string name="action_import">Импортировать</string>
+    <string name="action_export_selected_vcf">Экспорт (.vcf)</string>
+
+    <!-- Диалоги и уведомления -->
+    <string name="delete_selected_title">Переместить контакты в корзину?</string>
+    <string name="delete_selected_message">Выбранные контакты будут удалены из адресной книги. Действие можно сразу отменить.</string>
+    <string name="copied_to_clipboard">Скопировано</string>
+
+    <!-- Очистка и дни рождения -->
+    <string name="birthdays_empty_title">Ближайших дней рождения нет</string>
+    <string name="birthdays_empty_desc">Добавьте даты рождения в карточки контактов, чтобы отслеживать их здесь.</string>
+
+    <!-- Настройки -->
+    <string name="settings_appearance">Оформление</string>
+    <string name="settings_theme_mode">Тема</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_theme_amoled">AMOLED</string>
+    <string name="settings_dynamic_color">Динамические цвета</string>
+    <string name="settings_haptics">Тактильный отклик</string>
+    <string name="settings_support_link">Поддержать Pharos Team</string>
+    <string name="settings_support_desc">Помогите развивать приватные приложения без рекламы.</string>
+
+    <!-- Карточка контакта -->
+    <string name="detail_edit">Изменить</string>
+    <string name="detail_qr">QR-код</string>
+    <string name="detail_share_vcard">Отправить файл контактов (.vcf)</string>
+    <string name="detail_share_text">Отправить как текст</string>
+    <string name="detail_pin_shortcut">Добавить на рабочий стол</string>
+    <string name="detail_ringtone">Мелодия звонка</string>
+    <string name="detail_block_number">Заблокировать номер</string>
+    <string name="detail_unblock_number">Разблокировать номер</string>
+    <string name="detail_blocked_banner">Заблокирован только в приложении</string>
+    <string name="detail_section_phones">Телефоны</string>
+    <string name="detail_section_emails">Эл. почта</string>
+    <string name="detail_section_birthday">День рождения</string>
+    <string name="detail_section_addresses">Адреса</string>
+    <string name="detail_section_websites">Сайты</string>
+    <string name="detail_section_groups">Группы</string>
+    <string name="detail_section_notes">Заметки</string>
+    <string name="detail_delete_title">Переместить контакт в корзину?</string>
+    <string name="detail_delete_message">Контакт будет удалён из адресной книги. Действие можно сразу отменить.</string>
+    <string name="detail_more_options">Ещё действия</string>
+    <string name="detail_back">Назад</string>
+    <string name="detail_email_action">Письмо</string>
+    <string name="detail_birthday_today">Сегодня</string>
+    <string name="detail_primary_label">Основной</string>
+
+    <!-- Типы полей -->
+    <string name="field_type_mobile">Мобильный</string>
+    <string name="field_type_home">Домашний</string>
+    <string name="field_type_work">Рабочий</string>
+    <string name="field_type_main">Основной</string>
+    <string name="field_type_other">Другой</string>
+
+    <!-- Редактор контакта -->
+    <string name="editor_title_new">Новый контакт</string>
+    <string name="editor_title_edit">Редактировать контакт</string>
+    <string name="editor_save">Сохранить</string>
+    <string name="editor_name_label">Полное имя</string>
+    <string name="editor_phone_label">Телефон</string>
+    <string name="editor_add_phone">Добавить телефон</string>
+    <string name="editor_email_label">Эл. почта</string>
+    <string name="editor_add_email">Добавить почту</string>
+    <string name="editor_org_label">Организация</string>
+    <string name="editor_job_title_label">Должность</string>
+    <string name="editor_birthday_label">День рождения</string>
+    <string name="editor_birthday_pick">Выбрать дату</string>
+    <string name="editor_birthday_clear">Очистить дату</string>
+    <string name="editor_address_label">Адрес</string>
+    <string name="editor_add_address">Добавить адрес</string>
+    <string name="editor_website_label">Сайт</string>
+    <string name="editor_add_website">Добавить сайт</string>
+    <string name="editor_note_label">Заметка</string>
+    <string name="editor_photo_change">Сменить фото</string>
+    <string name="editor_photo_remove">Убрать фото</string>
+    <string name="editor_validation_empty">Введите имя или хотя бы один номер телефона или адрес почты.</string>
+    <string name="editor_discard_title">Отменить изменения?</string>
+    <string name="editor_discard_message">Несохранённые изменения контакта будут потеряны.</string>
+    <string name="editor_discard_confirm">Не сохранять</string>
+    <string name="editor_keep_editing">Продолжить</string>
+    <string name="editor_remove_field">Удалить поле</string>
+    <string name="editor_primary_toggle">Основной</string>
+    <string name="editor_section_identity">Основное</string>
+    <string name="editor_section_work">Работа</string>
+    <string name="editor_section_more">Дополнительно</string>
+
+    <!-- QR-код -->
+    <string name="qr_title">QR-код контакта</string>
+    <string name="qr_copy_vcard">Копировать .vcf</string>
+    <string name="qr_share_image">Отправить QR-код</string>
+    <string name="qr_payload_too_large">Слишком много данных для QR-кода. Лучше отправить файл контактов (.vcf).</string>
+    <string name="qr_scan_hint">Отсканируйте камерой другого устройства, чтобы добавить контакт офлайн.</string>
+
+    <!-- Уведомления -->
+    <string name="contact_saved">Контакт сохранён</string>
+    <string name="contact_deleted">Контакт перемещён в корзину</string>
+    <string name="contact_blocked">Заблокирован только в приложении</string>
+    <string name="contact_unblocked">Контакт разблокирован</string>
+    <string name="contact_shortcut_requested">Запрошено добавление ярлыка на экран</string>
+    <string name="contact_ringtone_updated">Мелодия звонка обновлена</string>
+
+    <!-- Очистка и корзина -->
+    <string name="hygiene_title_duplicates">Дубликаты</string>
+    <string name="hygiene_title_phone_format">Формат номеров</string>
+    <string name="hygiene_title_name_cleanup">Очистка имён</string>
+    <string name="hygiene_title_incomplete">Неполные контакты</string>
+    <string name="hygiene_title_trash">Корзина и история</string>
+    <string name="hygiene_apply">Применить</string>
+    <string name="hygiene_apply_all">Применить все</string>
+    <string name="hygiene_clean_title">Адресная книга в порядке</string>
+    <string name="hygiene_clean_desc">Дубликатов, ошибок формата и неполных карточек не найдено.</string>
+    <string name="hygiene_section_overview">Обзор</string>
+    <string name="hygiene_section_phone_items">Форматирование номеров</string>
+    <string name="hygiene_section_name_items">Исправление имён</string>
+    <string name="hygiene_section_incomplete_items">Неполные контакты</string>
+    <string name="hygiene_note_prefix">Заметка</string>
+    <string name="hygiene_missing_contact_info">Нет телефона и почты</string>
+    <string name="hygiene_show_all">Показать все (%1$d)</string>
+    <string name="hygiene_show_less">Свернуть</string>
+    <string name="trash_title">Корзина и история</string>
+    <string name="trash_section_deleted">Удалённые контакты</string>
+    <string name="trash_section_undo">Недавние изменения</string>
+    <string name="trash_empty_action">Очистить корзину</string>
+    <string name="trash_empty_confirm_title">Очистить корзину?</string>
+    <string name="trash_empty_confirm_message">Все контакты в корзине будут удалены навсегда. Отменить это действие нельзя.</string>
+    <string name="trash_restore">Восстановить</string>
+    <string name="trash_delete_forever">Удалить навсегда</string>
+    <string name="trash_none_title">Корзина пуста</string>
+    <string name="trash_none_desc">Удалённые контакты попадают сюда, чтобы их можно было восстановить.</string>
+    <string name="trash_undo_latest">Отменить последнее</string>
+    <string name="undo_op_edit">Контакт изменён</string>
+    <string name="undo_op_delete">Контакт удалён</string>
+    <string name="undo_op_merge">Контакты объединены</string>
+    <string name="undo_op_cleanup">Очистка применена</string>
+    <string name="undo_op_favorite">Избранное изменено</string>
+    <string name="undo_op_generic">Изменение записано</string>
+
+    <!-- Дубликаты -->
+    <string name="duplicates_title">Дубликаты</string>
+    <string name="duplicates_empty_title">Дубликатов нет</string>
+    <string name="duplicates_empty_desc">Все контакты в адресной книге уникальны.</string>
+    <string name="duplicates_preview_title">Объединение</string>
+    <string name="duplicates_choose_name">Основное имя</string>
+    <string name="duplicates_preview_result">Итоговый контакт</string>
+    <string name="duplicates_merge_confirm">Объединить</string>
+    <string name="duplicates_undo_hint">Перед объединением исходные контакты сохраняются в истории изменений.</string>
+    <string name="duplicates_reason_exact_phone">Одинаковый номер</string>
+    <string name="duplicates_reason_phone_suffix">Совпадает окончание номера</string>
+    <string name="duplicates_reason_exact_email">Одинаковая почта</string>
+    <string name="duplicates_reason_similar_name">Похожее имя</string>
+
+    <!-- Зашифрованный архив и синхронизация -->
+    <string name="vault_section_encrypted">Зашифрованный архив</string>
+    <string name="vault_section_encrypted_footer">Копия шифруется на устройстве вашей парольной фразой перед сохранением.</string>
+    <string name="vault_export_title">Экспорт копии (.phvault)</string>
+    <string name="vault_export_subtitle">Сохранить контакты в защищённый файл .phvault</string>
+    <string name="vault_import_title">Импорт копии (.phvault)</string>
+    <string name="vault_import_subtitle">Восстановить контакты из файла .phvault</string>
+    <string name="vault_section_vcard">Файлы контактов (.vcf)</string>
+    <string name="vault_vcard_export_title">Экспорт файла контактов (.vcf)</string>
+    <string name="vault_vcard_export_subtitle">Сохранить все контакты в файл .vcf (%1$d)</string>
+    <string name="vault_vcard_import_title">Импорт файла контактов (.vcf)</string>
+    <string name="vault_vcard_import_subtitle">Добавить контакты из сохранённого файла .vcf</string>
+    <string name="vault_section_sync">Синхронизация и контроль</string>
+    <string name="vault_offline_sync_title">Сетевая синхронизация отключена</string>
+    <string name="vault_offline_sync_subtitle">Офлайн-версия сохраняет копии только в выбранные локальные файлы.</string>
+    <string name="vault_cloud_sync_title">Синхронизация и папки</string>
+    <string name="vault_audit_log_title">Журнал сети</string>
+    <string name="vault_audit_log_subtitle">Просмотр исходящих запросов без паролей и данных контактов</string>
+    <string name="vault_dialog_export_title">Шифрование копии</string>
+    <string name="vault_dialog_import_title">Расшифровка копии</string>
+    <string name="vault_dialog_import_desc">Введите парольную фразу, которой был зашифрован файл .phvault.</string>
+    <string name="vault_dialog_export_action">Продолжить</string>
+    <string name="vault_dialog_import_action">Расшифровать</string>
+    <string name="vault_passphrase_label">Парольная фраза</string>
+    <string name="vault_passphrase_confirm_label">Подтвердите фразу</string>
+    <string name="vault_passphrase_show">Показать фразу</string>
+    <string name="vault_passphrase_hide">Скрыть фразу</string>
+    <string name="vault_passphrase_error_mismatch">Фразы не совпадают</string>
+    <string name="vault_passphrase_error_empty">Введите парольную фразу</string>
+
+    <!-- Интеграция и уведомления -->
+    <string name="hygiene_applied">Изменения очистки применены</string>
+    <string name="duplicates_merged">Дубликаты объединены</string>
+    <string name="trash_restored">Контакт восстановлен</string>
+    <string name="trash_emptied">Корзина очищена</string>
+    <string name="vcard_exported">Файл контактов (.vcf) сохранён</string>
+    <string name="vcard_imported">Файл контактов (.vcf) импортирован</string>
+    <string name="vault_exported">Зашифрованная копия сохранена</string>
+    <string name="vault_imported">Зашифрованная копия импортирована</string>
+    <string name="sync_completed">Синхронизация завершена</string>
+    <string name="sync_failed">Ошибка синхронизации</string>
+    <string name="oauth_not_configured">Вход в облако пока не настроен</string>
+    <string name="saf_folder_saved">Папка синхронизации сохранена</string>
+
+    <!-- Дни рождения -->
+    <string name="birthdays_bucket_today">Сегодня</string>
+    <string name="birthdays_bucket_later">Позже</string>
+    <string name="birthdays_sync_calendar">Синхронизировать с календарём</string>
+    <string name="birthdays_turning_age">Исполняется %1$d</string>
+    <string name="birthdays_tomorrow">Завтра</string>
+    <string name="birthdays_in_days">Через %1$d дн.</string>
+
+    <!-- Импорт с SIM-карты -->
+    <string name="sim_import_title">Импорт с SIM-карты</string>
+    <string name="sim_import_loading">Чтение контактов с SIM-карты…</string>
+    <string name="sim_import_unavailable_title">SIM-карта недоступна</string>
+    <string name="sim_import_unavailable_desc">Устройство не предоставило доступный список контактов с SIM-карты.</string>
+    <string name="sim_import_empty_title">На SIM-карте нет контактов</string>
+    <string name="sim_import_empty_desc">На SIM-карте нет сохранённых контактов для импорта.</string>
+    <string name="sim_import_already_exists">Уже есть</string>
+    <string name="sim_import_clear_selection">Снять выбор</string>
+    <string name="sim_import_action_count">Импортировать (%1$d)</string>
+
+    <!-- Виджеты -->
+    <string name="widget_permission_needed">Разрешите доступ к контактам в PharosContacts</string>
+    <string name="widget_no_favorites">В избранном пока нет контактов</string>
+    <string name="widget_quick_contact_title">Быстрый контакт</string>
+
+    <!-- Разделы настроек -->
+    <string name="settings_about_license">О приложении и лицензия</string>
+    <string name="settings_about_license_desc">Сведения о проекте, приватность и лицензия</string>
+    <string name="settings_account_filter">Аккаунты в списке</string>
+    <string name="settings_contacts_section">Контакты</string>
+    <string name="settings_data_privacy_section">Данные и приватность</string>
+    <string name="settings_edition_row">Сборка</string>
+    <string name="settings_help_guide">Справка и руководство</string>
+    <string name="settings_help_guide_desc">Поиск, перенос, дубликаты, дни рождения и приватность</string>
+    <string name="settings_project_support_section">Поддержка и о приложении</string>
+    <string name="settings_sim_import">Импорт с SIM-карты</string>
+    <string name="settings_sim_import_desc">Скопировать сохранённые номера с SIM-карты</string>
+    <string name="settings_transfer_hub">Импорт, экспорт и копии</string>
+    <string name="settings_transfer_hub_desc">SIM-карта, файл контактов (.vcf), зашифрованная копия и синхронизация</string>
+
+    <!-- Уведомления этапа II -->
+    <string name="birthdays_synced">Добавлено в календарь: %1$d</string>
+    <string name="birthdays_sync_unavailable">Не удалось синхронизировать дни рождения с календарём</string>
+    <string name="sim_contacts_imported">Импортировано с SIM: %1$d</string>
+
+    <!-- Переходы между приложениями Pharos -->
+    <string name="detail_create_calendar_event">Событие в PharosCalendar</string>
+    <string name="detail_call_recordings">Записи в PharosDialer</string>
+    <string name="transfer_open_files_title">Открыть PharosFiles</string>
+    <string name="transfer_open_files_subtitle">Просмотр резервных копий и файлов контактов (.vcf)</string>
+    <string name="interop_calendar_not_installed">Приложение PharosCalendar не установлено</string>
+    <string name="interop_dialer_not_installed">Приложение PharosDialer не установлено</string>
+    <string name="interop_files_not_installed">Приложение PharosFiles не установлено</string>
+</resources>
